@@ -34,11 +34,4 @@ The dataset consists of around **8,000 records** with the following columns:
 
 ---
 
-## 🧠 SQL Analyses Performed
 
-### 1. Overall Sales and Rating Summary  
-**Objective:** Get total and average sales metrics for the entire dataset.  
-```sql
-SELECT SUM(total_sales) AS Total_Sales,
-       AVG(Rating) AS Avg_Rating
-FROM blinkit_data;
